@@ -2,7 +2,7 @@
 
 void main()
 {
-
+blink red led()
 printf("Hello world");
 
 }
